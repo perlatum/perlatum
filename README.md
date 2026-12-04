@@ -4,7 +4,7 @@
 
 Engineering trust across time.
 
-[Website](https://perlatum.org) · [X](https://x.com/perlatum_org) · [Contact](mailto:mail@perlatum.org)
+[Website](https://perlatum.org) · [Publications](https://perlatum.org/publications) · [X](https://x.com/perlatum_org) · [Contact](mailto:mail@perlatum.org)
 
 ## Private messaging across time
 
@@ -64,12 +64,18 @@ Controlled experiments are informing the architecture. A full recovery demonstra
 
 No operational preservation service or commercial preservation commitment is currently being offered.
 
+## Publications
+
+- [What happens when the messenger disappears?](https://perlatum.org/publications/what-happens-when-the-messenger-disappears) · Essay · December 3, 2026. On private communication, digital permanence and engineering trust across time.
+
 ## Follow the journey
 
 We welcome conversations with individuals, researchers, archivists, infrastructure teams and others interested in the future of private communication and long-term preservation.
 
 - Website: https://perlatum.org
-- Research and development updates: https://x.com/perlatum_org
+- Publications: https://perlatum.org/publications
+- RSS: https://perlatum.org/rss.xml
+- Distribution and discussion on X: https://x.com/perlatum_org
 - Contact: mail@perlatum.org
 
 ## About the name
