@@ -66,6 +66,7 @@ No operational preservation service or commercial preservation commitment is cur
 
 ## Publications
 
+- [The Lifetime of a Secret](https://perlatum.org/publications/the-lifetime-of-a-secret) · Essay · December 5, 2026. On cryptographic evolution, the limits of permanence and engineering security across time.
 - [What happens when the messenger disappears?](https://perlatum.org/publications/what-happens-when-the-messenger-disappears) · Essay · December 3, 2026. On private communication, digital permanence and engineering trust across time.
 
 ## Follow the journey
