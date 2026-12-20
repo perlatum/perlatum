@@ -66,8 +66,26 @@ No operational preservation service or commercial preservation commitment is cur
 
 ## Publications
 
-- [The Lifetime of a Secret](https://perlatum.org/publications/the-lifetime-of-a-secret) · Essay · December 5, 2026. On cryptographic evolution, the limits of permanence and engineering security across time.
-- [What happens when the messenger disappears?](https://perlatum.org/publications/what-happens-when-the-messenger-disappears) · Essay · December 3, 2026. On private communication, digital permanence and engineering trust across time.
+### 003 · The Letter You Took Back
+
+On the right to change your mind and the lifetime of a cancellation.
+
+Essay · December 19, 2026  
+[Read](https://perlatum.org/publications/the-letter-you-took-back) · [Listen](https://perlatum.org/publication-assets/the-letter-you-took-back/narration-6f70da31ee251d77cde0082c999736668ef0437b3870f8365f83453fe4077de6.mp3) · [Watch](https://perlatum.org/publication-assets/the-letter-you-took-back/film-32bb34c3.mp4)
+
+### 002 · The Lifetime of a Secret
+
+On cryptographic evolution, the limits of permanence and engineering security across time.
+
+Essay · December 5, 2026  
+[Read](https://perlatum.org/publications/the-lifetime-of-a-secret) · [Listen](https://perlatum.org/publication-assets/the-lifetime-of-a-secret/narration-7ae414b3bd0410e765e8e0da9ae2b8e9b6ce71759ddc14a631585888a8775dd1.mp3) · [Watch](https://perlatum.org/publication-assets/the-lifetime-of-a-secret/film-8271db7e.mp4)
+
+### 001 · What happens when the messenger disappears?
+
+On private communication, digital permanence and engineering trust across time.
+
+Essay · December 3, 2026  
+[Read](https://perlatum.org/publications/what-happens-when-the-messenger-disappears) · [Listen](https://perlatum.org/publication-assets/what-happens-when-the-messenger-disappears/narration-7767de05c9e90d6139f5ba2075fe9dccd494dc1c4c6ac3afd5431281d79bdc2d.mp3) · [Watch](https://perlatum.org/publication-assets/what-happens-when-the-messenger-disappears/film-350f3bab.mp4)
 
 ## Follow the journey
 
