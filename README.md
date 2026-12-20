@@ -87,6 +87,8 @@ On private communication, digital permanence and engineering trust across time.
 Essay · December 3, 2026  
 [Read](https://perlatum.org/publications/what-happens-when-the-messenger-disappears) · [Listen](https://perlatum.org/publication-assets/what-happens-when-the-messenger-disappears/narration-7767de05c9e90d6139f5ba2075fe9dccd494dc1c4c6ac3afd5431281d79bdc2d.mp3) · [Watch](https://perlatum.org/publication-assets/what-happens-when-the-messenger-disappears/film-350f3bab.mp4)
 
+[Research independence and AI use](RESEARCH-INDEPENDENCE.md)
+
 ## Follow the journey
 
 We welcome conversations with individuals, researchers, archivists, infrastructure teams and others interested in the future of private communication and long-term preservation.
